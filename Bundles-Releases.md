@@ -7,13 +7,16 @@ For an evolution
   * Ensure that the repository doesn't exist (even with another release suffix)
   * If it exists remove it
 * In **"telosys-tools"**
+  * Select the wanted bundle repository 
   * **FORK** the current bundle repository from  **"telosys-tools"**  to  **"telosys-tools-beta"**
+     * "**Fork**" button 
+     * Select the destination, in this case "**telosys-tools-beta**"
 * In **"telosys-tools-beta"** 
   * **RENAME** the repository "-Rn" to "-RCn+1" ( eg "_mybundle-R2_" to "_mybundle-RC3_" )
 
 ### Publish a new Release in "telosys-tools"
 In **"telosys-tools"** 
-* Ensure that the repository does not exist
+* Ensure that the repository does not exist (even with another release suffix)
 * If the repository exists remove it or move it in "telosys-tools-archive"
 
 In **"telosys-tools-beta"** 
@@ -36,4 +39,3 @@ In **"telosys-tools-beta"**
           * _Name of the repository to confirm_ 
           * _New owner's GitHub username_ : "telosys-tools"
           * _Password_
-
