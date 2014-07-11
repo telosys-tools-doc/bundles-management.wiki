@@ -15,23 +15,23 @@ For an evolution
   * **RENAME** the repository "-Rn" to "-RCn+1" ( eg "_mybundle-R2_" to "_mybundle-RC3_" )
 
 ### Publish a new Release in "telosys-tools"
-In **"telosys-tools"** 
-* Ensure that the repository does not exist (even with another release suffix)
-* If the repository exists remove it or move it in "telosys-tools-archive"
-
 In **"telosys-tools-beta"** 
   * **CREATE A NEW RELEASE** in the repository 
      * Button "**Releases**" 
          * If first release 
             * "_Create a new release_"
-            * Input the release name "**Rn**" and "**Publish**"
          * If not first release
             * "_Draft a new release_" 
-            * Input the Tag name "**Rn**" and "**Publish**"
-     * xxx
-  * **RENAME** the repository in order to set the final name "-RCn" to "-Rn" 
+         * Input the "_Tag version_" "**Rn**" and "**Publish**"
+  * **RENAME** the repository in order to set the final name ( change suffix "-RCn" to "-Rn" )
      * Button "**Settings**" 
      * Change the "Repository name" (eg "_mybundle-R3_")  and "**Rename**"
+
+In **"telosys-tools"** 
+* Ensure that the repository does not exist (even with another release suffix)
+* If the repository exists remove it (or move it to "telosys-tools-archive" to keep it)
+
+In **"telosys-tools-beta"** 
   * **TRANSFER** the repository in "**telosys-tools**" 
      * Button "**Settings**" 
      * "_Transfer ownership_" ( Button "**Transfer**" )
