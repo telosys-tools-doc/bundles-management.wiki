@@ -31,6 +31,6 @@ In **"telosys-tools-beta"**
      * "_Transfer ownership_" ( Button "**Transfer**" )
      * Input : 
           * _Name of the repository to confirm_ 
-          * _New owner's GitHub username_ : "telosys"
+          * _New owner's GitHub username_ : "telosys-tools"
           * _Password_
 
