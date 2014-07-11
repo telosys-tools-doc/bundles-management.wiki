@@ -11,7 +11,7 @@ For an evolution
 ### Publish a new Release in "telosys-tools"
 * In **"telosys-tools-beta"** 
   * **CREATE A NEW RELEASE** in the repository 
-     * Button "Releases" 
+     * Button "**Releases**" 
          * If first release 
             * "Create a new release"
             * Input the release name "Rn" and "Publish"
@@ -19,4 +19,4 @@ For an evolution
             * "Draft a new release" 
             * Input the Tag name "Rn" and "Publish"
      * xxx
-  * **RENAME** the repository "-Rn" to "-RCn+1" 
+  * **RENAME** the repository in order to set the final name "-RCn" to "-Rn" 
