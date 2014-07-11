@@ -3,10 +3,13 @@
 The new RC can be a new bundle created from scratch or an evolution of an existing bundle
 
 For an evolution 
+* In **"telosys-tools-beta"** 
+  * Ensure that the repository doesn't exist (even with another release suffix)
+  * If it exists remove it
 * In **"telosys-tools"**
   * **FORK** the current bundle repository from  **"telosys-tools"**  to  **"telosys-tools-beta"**
 * In **"telosys-tools-beta"** 
-  * **RENAME** the repository "-Rn" to "-RCn+1" 
+  * **RENAME** the repository "-Rn" to "-RCn+1" ( eg "_mybundle-R2_" to "_mybundle-RC3_" )
 
 ### Publish a new Release in "telosys-tools"
 In **"telosys-tools"** 
@@ -25,7 +28,7 @@ In **"telosys-tools-beta"**
      * xxx
   * **RENAME** the repository in order to set the final name "-RCn" to "-Rn" 
      * Button "**Settings**" 
-     * Change the "Repository name" (eg "mybundle-R3")  and "**Rename**"
+     * Change the "Repository name" (eg "_mybundle-R3_")  and "**Rename**"
   * **TRANSFER** the repository in "**telosys-tools**" 
      * Button "**Settings**" 
      * "_Transfer ownership_" ( Button "**Transfer**" )
