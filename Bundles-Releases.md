@@ -5,7 +5,7 @@ The new RC can be a new bundle created from scratch or an evolution of an existi
 For an evolution 
 * In **"telosys-tools-beta"** 
   * Ensure that the repository doesn't exist (even with another release suffix)
-  * If it exists remove it
+  * If it exists check it has been published and remove it
 * In **"telosys-tools"**
   * Select the wanted bundle repository 
   * **FORK** the current bundle repository from  **"telosys-tools"**  to  **"telosys-tools-beta"**
