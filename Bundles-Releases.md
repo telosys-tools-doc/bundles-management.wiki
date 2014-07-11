@@ -9,8 +9,8 @@ For an evolution
   * **RENAME** the repository "-Rn" to "-RCn+1" 
 
 ### Publish a new Release in "telosys-tools"
-* In **"telosys-tools-beta"** 
-  * **CREATE A NEW RELEASE** in the repository 
+In **"telosys-tools-beta"** 
+  1. **CREATE A NEW RELEASE** in the repository 
      * Button "**Releases**" 
          * If first release 
             * "Create a new release"
@@ -19,4 +19,13 @@ For an evolution
             * "Draft a new release" 
             * Input the Tag name "Rn" and "Publish"
      * xxx
-  * **RENAME** the repository in order to set the final name "-RCn" to "-Rn" 
+  2. **RENAME** the repository in order to set the final name "-RCn" to "-Rn" 
+  3. **TRANSFER** the repository in "**telosys-tools**" 
+     * Button "**Settings**" 
+     * "Transfer ownership" ( Button "**Transfer**" )
+     * Input : 
+          * _Name of the repository to confirm_ 
+          * _New owner's GitHub username_ : "telosys"
+          * _Password_
+
+
