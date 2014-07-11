@@ -14,6 +14,8 @@ For an evolution
 * In **"telosys-tools-beta"** 
   * **RENAME** the repository suffix `-Rn` to `-RCn+1` ( eg "_mybundle-R2_" to "_mybundle-RC3_" )
 
+Now you can work on the new "Release Candidate" until it's ready for publication...
+
 ### Publish a new Release in "telosys-tools"
 In **"telosys-tools-beta"** 
   * **CREATE A NEW RELEASE** in the repository 
