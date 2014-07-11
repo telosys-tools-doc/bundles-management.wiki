@@ -25,7 +25,7 @@ In **"telosys-tools-beta"**
      * xxx
   * **RENAME** the repository in order to set the final name "-RCn" to "-Rn" 
      * Button "**Settings**" 
-     * Change the "Repository name" and "**Rename**"
+     * Change the "Repository name" (eg "mybundle-R3")  and "**Rename**"
   * **TRANSFER** the repository in "**telosys-tools**" 
      * Button "**Settings**" 
      * "_Transfer ownership_" ( Button "**Transfer**" )
