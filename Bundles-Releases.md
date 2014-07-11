@@ -10,9 +10,9 @@ For an evolution
   * Select the wanted bundle repository 
   * **FORK** the current bundle repository from  **"telosys-tools"**  to  **"telosys-tools-beta"**
      * "**Fork**" button 
-     * Select the destination, in this case "**telosys-tools-beta**"
+     * Select the destination, in this case "**telosys-tools-beta**". If a destination is not selectable it means the repository already exists in this organisation) 
 * In **"telosys-tools-beta"** 
-  * **RENAME** the repository "-Rn" to "-RCn+1" ( eg "_mybundle-R2_" to "_mybundle-RC3_" )
+  * **RENAME** the repository suffix `-Rn` to `-RCn+1` ( eg "_mybundle-R2_" to "_mybundle-RC3_" )
 
 ### Publish a new Release in "telosys-tools"
 In **"telosys-tools-beta"** 
