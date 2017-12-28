@@ -13,7 +13,8 @@ Select **"Specific location : this current workspace (each bundle is a projetc)"
 
 Choose the bundle you want to use/update. 
 
-Use "Copy to clipboard" to copy the Git repository URL.
+Use "Copy to clipboard" to copy the Git repository URL in the clipboard (for future use)
+
 
 ### On Eclipse
 
