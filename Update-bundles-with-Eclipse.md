@@ -18,23 +18,31 @@ Use "Copy to clipboard" to copy the Git repository URL in the clipboard (for fut
 
 ### On Eclipse
 
-"Import..." / "Git" / "Project from Git"
+"Import..." 
+
+    "Git" 
+
+    "Project from Git"
+
+    "Next >"
 
 Select Repository Source : 
 
     "Clone URI"
 
+    "Next >"
+
 Source Git Repository 
 
     The location URI is filled with the GitHub repository URI stored in the clipboard
 
-    "Next >>>"
+    "Next >"
 
 Branch Selection : 
 
     keep "master"
 
-    "Next >>>"
+    "Next >"
 
 Local Destination 
 
@@ -44,13 +52,13 @@ Local Destination
 
     If necessary the bundle name can be changed at this step
 
-    "Next >>>"
+    "Next >"
 
 Select a wizard to use for importing projects
 
     "Import as general project"
 
-    "Next >>>"
+    "Next >"
 
 Import project 
 
