@@ -7,7 +7,7 @@ Templates bundles folder location :
 Select **"Specific location : this current workspace (each bundle is a projetc)"**
 
 
-## Import a bundle from GitHub 
+## Import a bundle in Eclipse from GitHub 
 
 **On GitHub**
 
