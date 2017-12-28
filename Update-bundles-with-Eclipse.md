@@ -9,13 +9,13 @@ Select **"Specific location : this current workspace (each bundle is a projetc)"
 
 ## Import a bundle in Eclipse from GitHub 
 
-**On GitHub**
+### On GitHub
 
 Choose the bundle you want to use/update. 
 
 Use "Copy to clipboard" to copy the Git repository URL.
 
-**On Eclipse**
+### On Eclipse
 
 "Import..." / "Git" / "Project from Git"
 
