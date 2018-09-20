@@ -7,6 +7,11 @@ Project name = the bundle name
 
 In the project 
 
+* templates.cfg 
+* README.md
+* LICENCE 
+* ".vm" files 
+
 
 Or just copy existing files 
 
